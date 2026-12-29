@@ -1,0 +1,118 @@
+/* ===== CONTACT PAGE =====
+   Uses the colour variables defined in style.css */
+
+.contact-section {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: start;
+    gap: 70px;
+
+    padding: 90px 10%;
+}
+
+.contact-details {
+    margin-top: 40px;
+}
+
+.contact-details div {
+    padding: 18px 0;
+    border-bottom: 1px solid var(--border);
+}
+
+.contact-details dt {
+    color: var(--accent);
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.contact-details dd {
+    font-size: 15px;
+    overflow-wrap: anywhere;
+}
+
+
+.contact-card {
+    padding: 40px 35px;
+    background-color: var(--bg-card);
+    border: 1px solid var(--border);
+}
+
+.contact-form {
+    display: grid;
+    gap: 20px;
+}
+
+.form-field label {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.form-field input:not([type="checkbox"]),
+.form-field select,
+.form-field textarea {
+    width: 100%;
+    padding: 13px 15px;
+
+    background-color: var(--bg-main);
+    color: var(--text-main);
+    border: 1px solid #5F7687;
+
+    font-family: inherit;
+    font-size: 16px;
+}
+
+.form-field textarea {
+    resize: vertical;
+}
+
+.form-field input:focus-visible,
+.form-field select:focus-visible,
+.form-field textarea:focus-visible,
+.contact-card button:focus-visible {
+    outline: 2px solid var(--accent-light);
+    outline-offset: 2px;
+}
+
+.form-check {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.form-check input {
+    width: 18px;
+    height: 18px;
+    flex-shrink: 0;
+    accent-color: var(--accent);
+}
+
+.form-check label {
+    margin-bottom: 0;
+    font-weight: normal;
+}
+
+.form-check a {
+    color: var(--accent-light);
+    text-decoration: underline;
+}
+
+.contact-card button {
+    font-family: inherit;
+    cursor: pointer;
+}
+
+.contact-card .btn-secondary {
+    background-color: transparent;
+}
+
+.contact-card .btn-secondary:hover {
+    background-color: var(--accent-light);
+}
+
+.form-hint {
+    font-size: 12px;
+}
