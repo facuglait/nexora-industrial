@@ -116,3 +116,38 @@
 .form-hint {
     font-size: 12px;
 }
+
+
+.contact-form[hidden] {
+    display: none;
+}
+
+/* Validation messages */
+
+.contact-form .form-error {
+    margin-top: 6px;
+    color: #FF9C8F;
+    font-size: 13px;
+}
+
+.contact-form .form-error:empty {
+    display: none;
+}
+
+.form-field [aria-invalid="true"]:not([type="checkbox"]) {
+    border-color: #FF9C8F;
+}
+
+.contact-success h3 {
+    margin-bottom: 10px;
+    font-size: 23px;
+    overflow-wrap: anywhere;
+}
+
+.contact-success p {
+    margin-bottom: 25px;
+}
+
+.contact-success:focus {
+    outline: none;
+}
