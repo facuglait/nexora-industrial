@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nexora Industrial | Contact</title>
+
+    <!-- Global CSS -->
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+
+    <header class="navbar">
+        <a href="../index.html" class="logo">
+            NEXORA<span>INDUSTRIAL</span>
+        </a>
+
+        <nav class="nav-links">
+            <a href="../index.html">Home</a>
+            <a href="product.html">Product</a>
+            <a href="about.html">About Us</a>
+            <a href="team.html">Team</a>
+            <a href="news.html">News</a>
+            <a href="partners.html">Partners</a>
+            <a href="contact.html" class="nav-contact active">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- INTRO -->
+        <section class="partners-hero">
+            <p class="partners-label">GET IN TOUCH</p>
+            <h1>Contact Us</h1>
+            <p>
+                Tell us about your factory. Request a demo, ask us a
+                question or explore a partnership with Nexora.
+            </p>
+        </section>
+
+
+        <!-- CONTACT DETAILS + FORM -->
+        <section class="contact-section">
+
+            <div class="contact-info">
+
+                <span class="section-tag">LET'S TALK</span>
+
+                <h2>
+                    START YOUR
+                    <span>AUTOMATION JOURNEY.</span>
+                </h2>
+
+                <p>
+                    Whether you already run automated lines or are taking
+                    the first step, our team can show you how one platform
+                    helps you supervise your whole factory.
+                </p>
+
+                <dl class="contact-details">
+                    <div>
+                        <dt>Email</dt>
+                        <dd>contact@nexora-industrial.example</dd>
+                    </div>
+                    <div>
+                        <dt>Location</dt>
+                        <dd>Madrid, Spain</dd>
+                    </div>
+                    <div>
+                        <dt>Office hours</dt>
+                        <dd>Monday to Friday, 9:00 – 18:00 (CET)</dd>
+                    </div>
+                </dl>
+
+            </div>
+
+
+            <div class="contact-card">
+
+                <form id="contact-form" class="contact-form">
+
+                    <p class="form-hint">Fields marked with * are required.</p>
+
+                    <div class="form-field">
+                        <label for="name">Full name *</label>
+                        <input type="text" id="name" name="name" autocomplete="name" maxlength="80"
+                            aria-describedby="name-error" required>
+                        <p class="form-error" id="name-error"></p>
+                    </div>
+
+                    <div class="form-field">
+                        <label for="email">Email *</label>
+                        <input type="email" id="email" name="email" autocomplete="email" maxlength="120"
+                            aria-describedby="email-error" required>
+                        <p class="form-error" id="email-error"></p>
+                    </div>
+
+                    <div class="form-field">
+                        <label for="company">Company</label>
+                        <input type="text" id="company" name="company" autocomplete="organization" maxlength="80">
+                    </div>
+
+                    <div class="form-field">
+                        <label for="enquiry">Type of enquiry *</label>
+                        <select id="enquiry" name="enquiry" aria-describedby="enquiry-error" required>
+                            <option value="">Select an option</option>
+                            <option value="demo">Request a demo</option>
+                            <option value="general">General question</option>
+                            <option value="partnership">Partnership</option>
+                        </select>
+                        <p class="form-error" id="enquiry-error"></p>
+                    </div>
+
+                    <div class="form-field">
+                        <label for="message">Message *</label>
+                        <textarea id="message" name="message" rows="5" maxlength="1000"
+                            aria-describedby="message-error" required></textarea>
+                        <p class="form-error" id="message-error"></p>
+                    </div>
+
+                    <div class="form-field">
+                        <div class="form-check">
+                            <input type="checkbox" id="privacy" name="privacy" aria-describedby="privacy-error" required>
+                            <label for="privacy">
+                                I accept the <a href="faq.html">privacy policy</a>. *
+                            </label>
+                        </div>
+                        <p class="form-error" id="privacy-error"></p>
+                    </div>
+
+                    <button type="submit" class="btn-primary">Send Message</button>
+
+                    <p class="form-hint">
+                        Nexora Industrial is a fictional company. This form
+                        does not send or store your data.
+                    </p>
+
+                </form>
+
+                <!-- Shown by js/contact.js when the form is valid -->
+                <div id="contact-success" class="contact-success" tabindex="-1" hidden>
+                    <h3>Thank you, <span id="success-name"></span>!</h3>
+                    <p>Your form has been completed correctly.</p>
+                    <button type="button" id="new-message" class="btn-secondary">Write another message</button>
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer class="footer">
+
+        <div class="footer-main">
+
+            <div class="footer-brand">
+
+                <a href="../index.html" class="logo">
+                    NEXORA<span>INDUSTRIAL</span>
+                </a>
+
+                <p>
+                    Engineering a smarter and more autonomous
+                    industrial future.
+                </p>
+
+            </div>
+
+
+            <div class="footer-links">
+
+                <h3>Explore</h3>
+
+                <a href="product.html">Product</a>
+                <a href="about.html">About Us</a>
+                <a href="team.html">Our Team</a>
+                <a href="news.html">News</a>
+
+            </div>
+
+
+            <div class="footer-links">
+
+                <h3>Information</h3>
+
+                <a href="partners.html">Partners</a>
+                <a href="contact.html">Contact</a>
+                <a href="faq.html">FAQ & Legal</a>
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            <p>© 2026 Nexora Industrial. All rights reserved.</p>
+
+            <p>SMART MANUFACTURING. AUTONOMOUS FUTURE.</p>
+
+        </div>
+
+    </footer>
+
+</body>
+
+</html>
