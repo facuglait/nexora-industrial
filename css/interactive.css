@@ -1,0 +1,75 @@
+/* ===== STYLES FOR js/main.js =====
+   Mobile menu, scroll animations and "back to top" button */
+
+.menu-button {
+    display: none;
+    padding: 10px 20px;
+    background-color: transparent;
+    color: var(--accent-light);
+    border: 1px solid var(--accent);
+    font-family: inherit;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+.top-button {
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    z-index: 10;
+    width: 46px;
+    height: 46px;
+    background-color: var(--accent);
+    color: var(--bg-main);
+    border: 1px solid var(--bg-main);
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.top-button[hidden] {
+    display: none;
+}
+
+.menu-button:focus-visible,
+.top-button:focus-visible {
+    outline: 2px solid var(--accent-light);
+    outline-offset: 2px;
+}
+
+.reveal {
+    opacity: 0;
+}
+
+.revealed {
+    animation: reveal 0.6s ease-out;
+}
+
+@keyframes reveal {
+    from {
+        opacity: 0;
+        transform: translateY(24px);
+    }
+}
+
+@media (max-width: 1000px) {
+
+    .navbar.has-menu {
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+
+    .has-menu .menu-button {
+        display: block;
+    }
+
+    .has-menu .nav-links {
+        display: none;
+    }
+
+    .has-menu.menu-open .nav-links {
+        display: flex;
+        flex-direction: column;
+        flex-basis: 100%;
+    }
+
+}
