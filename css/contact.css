@@ -151,3 +151,25 @@
 .contact-success:focus {
     outline: none;
 }
+
+
+@media (max-width: 1000px) {
+
+    .contact-section {
+        gap: 35px;
+        padding: 70px 7%;
+    }
+
+}
+
+@media (max-width: 768px) {
+
+    .contact-section {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-card {
+        padding: 30px 22px;
+    }
+
+}
