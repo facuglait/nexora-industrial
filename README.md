@@ -77,7 +77,9 @@ TODO: assign the roles (CEO, CTO, CPO, CMO, COO, CFO, UX/UI Lead) and explain wh
 
 - **HTML:** structure and content of every page.
 - **CSS:** design of the website. We use variables for the colours, Grid and Flexbox for the layout, and media queries to adapt the pages to mobile screens.
-- **JavaScript:** TODO (explain what it does if the team adds it, or delete this line).
+- **JavaScript:** it runs only in the browser, with no backend.
+  - `js/main.js` is shared by the pages. It opens and closes the menu on small screens, animates blocks when they appear on scroll and adds a "back to top" button. The animations are turned off if the user prefers reduced motion.
+  - `js/contact.js` validates the contact form, shows an error message next to each field and displays a confirmation without reloading the page. No data is sent or stored.
 - **Git and GitHub:** version control and teamwork.
 - **GitHub Pages:** TODO once it is active. We will use it for the publication of the website.
 - **AI tools:** used to develop the product idea and to help write part of the code and content, including the News page and the first draft of this document. TODO: each member adds how they used them.
