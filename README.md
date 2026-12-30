@@ -43,7 +43,7 @@ We used Git and GitHub to work together, and GitHub Pages to publish the website
 
 We also used AI tools for the product idea and for part of the code and texts. 
 
-We used AI in order to understand how to structure the first version of code for the website. We reviewed and edited what AI was helping us with, and checked for mistakes in each step of the way. We deepened our learning on how links between folders work and how commits work in Github, working together so that nothing breaks. We used AI tools as a guide that helped us deepen our knowledge and understanding on how to use Github for group work. 
+We used AI in order to understand how to structure the first version of code for the website. We reviewed and edited what AI was helping us with, and checked for mistakes in each step of the way. We deepened our learning on how links between folders work and how commits work in Github, working together so that nothing breaks. We used AI tools as a guide that helped us deepen our knowledge and understanding of how to use Github for group work. We also used AI to help polish our final product so everything would be coherent, while still checking ourselves. 
 
 
 ## 4. Partner Selection
