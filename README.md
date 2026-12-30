@@ -1,6 +1,7 @@
 # Nexora Industrial
 
 Design Detailed Document (DDD) for Practical Work II - Group 4.
+
 Group members: Facundo Glait, Ashton Abrenilla, Ángel Fernández Alonso, Giovanna Cherchi Hernández, Yago Martín Fernández, Juan Gil López
 
 Website: https://facuglait.github.io/nexora-industrial/ 
