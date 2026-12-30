@@ -1,0 +1,234 @@
+/* ===== PRODUCT PAGE =====
+   Colours come from the variables in style.css */
+
+.product-hero {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 60px;
+    padding: 100px 10%;
+}
+
+.product-hero h1 {
+    font-size: clamp(36px, 4.6vw, 62px);
+    line-height: 1.08;
+    margin-bottom: 25px;
+}
+
+.product-hero h1 span {
+    color: var(--accent);
+}
+
+.product-hero p {
+    max-width: 520px;
+    margin-bottom: 35px;
+    font-size: 17px;
+}
+
+/* Example of the platform's main screen */
+.dashboard {
+    background-color: var(--bg-card);
+    border: 1px solid var(--border);
+}
+
+.dashboard table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+}
+
+.dashboard caption {
+    padding: 18px 20px;
+    text-align: left;
+    font-weight: bold;
+    border-bottom: 1px solid var(--border);
+}
+
+.dashboard th,
+.dashboard td {
+    padding: 14px 20px;
+    text-align: left;
+    border-bottom: 1px solid var(--border);
+}
+
+.dashboard thead th {
+    color: var(--text-secondary);
+    font-size: 12px;
+}
+
+.dashboard .status-ok {
+    color: #7FD1A6;
+}
+
+.dashboard .status-warning {
+    color: #F0C674;
+}
+
+.dashboard p {
+    margin: 0;
+    padding: 14px 20px;
+    font-size: 13px;
+}
+
+/* Features */
+.features-section,
+.usecases-section {
+    padding: 100px 10%;
+    background-color: var(--bg-secondary);
+}
+
+.feature-row {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 40px;
+    padding: 28px 0;
+    border-top: 1px solid var(--border);
+}
+
+.feature-row h3 {
+    font-size: 21px;
+}
+
+.feature-row p {
+    max-width: 640px;
+}
+
+.feature-row p + p {
+    margin-top: 10px;
+    color: var(--accent-light);
+}
+
+/* How it works */
+.steps-section,
+.pricing-section {
+    padding: 100px 10%;
+}
+
+.steps-list {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+    list-style: none;
+    counter-reset: step;
+}
+
+.steps-list li {
+    counter-increment: step;
+    padding-top: 20px;
+    border-top: 2px solid var(--accent);
+}
+
+/* The number is created by CSS, so it always follows the order */
+.steps-list li::before {
+    content: counter(step);
+    display: block;
+    margin-bottom: 12px;
+    color: var(--accent);
+    font-size: 26px;
+    font-weight: bold;
+}
+
+.steps-list h3,
+.usecase h3 {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+/* Use cases */
+.usecases-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+}
+
+/* Pricing */
+.plans-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.plan {
+    display: flex;
+    flex-direction: column;
+    padding: 35px 28px;
+    background-color: var(--bg-card);
+    border: 1px solid var(--border);
+}
+
+.plan-featured {
+    border-color: var(--accent);
+}
+
+.plan h3 {
+    font-size: 20px;
+}
+
+.plan .plan-price {
+    margin: 15px 0 5px;
+    color: var(--text-main);
+    font-size: 32px;
+    font-weight: bold;
+}
+
+.plan ul {
+    flex-grow: 1;
+    margin: 22px 0 30px;
+    list-style: none;
+    color: var(--text-secondary);
+    font-size: 15px;
+}
+
+.plan li {
+    padding: 9px 0;
+    border-top: 1px solid var(--border);
+}
+
+.plan .btn-primary,
+.plan .btn-secondary {
+    text-align: center;
+}
+
+.pricing-note {
+    margin-top: 25px;
+}
+
+@media (max-width: 1000px) {
+
+    .product-hero,
+    .plans-grid,
+    .usecases-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .steps-list {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width: 650px) {
+
+    .product-hero,
+    .features-section,
+    .steps-section,
+    .usecases-section,
+    .pricing-section {
+        padding: 70px 7%;
+    }
+
+    .feature-row,
+    .steps-list {
+        grid-template-columns: 1fr;
+    }
+
+    .feature-row {
+        gap: 10px;
+    }
+
+    .dashboard th,
+    .dashboard td {
+        padding: 12px;
+    }
+
+}
