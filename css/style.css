@@ -668,3 +668,247 @@ section p {
     }
 
 }
+
+
+/* ========================================= */
+/* INDIVIDUAL TEAM MEMBER PAGES */
+/* ========================================= */
+
+
+/* PERSONAL INTRODUCTION */
+
+.member-intro {
+    padding: 100px 10%;
+    background-color: var(--bg-main);
+}
+
+.member-intro .section-heading {
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+.member-intro h2 {
+    font-size: clamp(40px, 5vw, 65px);
+    margin-bottom: 15px;
+}
+
+.member-intro h3 {
+    color: var(--accent-light);
+    font-size: 19px;
+    margin-bottom: 25px;
+}
+
+.member-intro p {
+    max-width: 750px;
+    line-height: 1.9;
+}
+
+
+/* PERSONAL PHOTOS */
+
+.member-photos {
+    padding: 90px 10%;
+    background-color: var(--bg-secondary);
+}
+
+.member-photos .section-heading {
+    max-width: 1200px;
+    margin: 0 auto 45px;
+}
+
+.photos-grid {
+    max-width: 1200px;
+    margin: auto;
+
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.photos-grid img {
+    width: 100%;
+    height: 380px;
+    object-fit: cover;
+    object-position: center;
+
+    border: 1px solid var(--border);
+    transition: transform 0.3s ease;
+}
+
+.photos-grid img:hover {
+    transform: scale(1.02);
+}
+
+
+/* RESPONSIBILITIES */
+
+.member-responsibilities {
+    padding: 100px 10%;
+    background-color: var(--bg-main);
+}
+
+.member-responsibilities .section-heading {
+    max-width: 750px;
+    margin: 0 auto 50px;
+}
+
+.member-responsibilities .section-heading p {
+    line-height: 1.8;
+}
+
+.responsibilities-grid {
+    max-width: 1200px;
+    margin: auto;
+
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.responsibility-card {
+    padding: 30px;
+    background-color: var(--bg-card);
+    border: 1px solid var(--border);
+
+    transition: transform 0.3s ease,
+                border-color 0.3s ease;
+}
+
+.responsibility-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--accent);
+}
+
+.responsibility-card span {
+    display: block;
+    color: var(--accent);
+    font-size: 13px;
+    font-weight: bold;
+    margin-bottom: 25px;
+}
+
+.responsibility-card h3 {
+    font-size: 18px;
+    margin-bottom: 12px;
+}
+
+.responsibility-card p {
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+
+/* SOCIAL MEDIA */
+
+.member-socials {
+    padding: 85px 10%;
+    background-color: var(--bg-secondary);
+    text-align: center;
+}
+
+.member-socials .section-heading {
+    margin: 0 auto 35px;
+}
+
+.social-links {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.social-links a {
+    display: inline-block;
+    padding: 14px 28px;
+
+    border: 1px solid var(--accent);
+    color: var(--accent-light);
+
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1px;
+
+    transition: 0.3s;
+}
+
+.social-links a:hover {
+    background-color: var(--accent);
+    color: var(--bg-main);
+}
+
+
+/* CURRICULUM VITAE */
+
+.member-cv {
+    padding: 100px 10%;
+    background-color: var(--bg-main);
+    text-align: center;
+}
+
+.member-cv .section-heading {
+    margin: 0 auto;
+}
+
+.member-cv p {
+    margin-bottom: 30px;
+}
+
+.member-cv .btn {
+    display: inline-block;
+    padding: 15px 25px;
+
+    background-color: var(--accent);
+    color: var(--bg-main);
+
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1px;
+
+    border: 1px solid var(--accent);
+    transition: 0.3s;
+}
+
+.member-cv .btn:hover {
+    background-color: var(--accent-light);
+    border-color: var(--accent-light);
+}
+
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 900px) {
+
+    .responsibilities-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .photos-grid img {
+        height: 320px;
+    }
+
+}
+
+@media (max-width: 650px) {
+
+    .member-intro,
+    .member-photos,
+    .member-responsibilities,
+    .member-socials,
+    .member-cv {
+        padding: 65px 7%;
+    }
+
+    .photos-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .photos-grid img {
+        height: 350px;
+    }
+
+    .responsibilities-grid {
+        grid-template-columns: 1fr;
+    }
+
+}
+
