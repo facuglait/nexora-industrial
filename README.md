@@ -2,6 +2,10 @@
 
 Design Detailed Document (DDD) for Practical Work II - Group 4.
 
+Website: https://facuglait.github.io/nexora-industrial/ 
+
+Repository: https://github.com/facuglait/nexora-industrial
+
 ## Overview
 
 Nexora Industrial is a fictional startup that offers a software platform to supervise and coordinate highly automated factories. It is based on our Practical Work I topic: dark factories, which can run with very little human intervention.
